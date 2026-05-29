@@ -49,12 +49,6 @@ public class Test01_CustomArrayList {
         data[index]=val;
     }
 
-
-
-
-
-
-
     private void resize() {
         int[] temp = new int[data.length * 2];
 
