@@ -1,4 +1,4 @@
-package module10_java8;
+package module10_java8_Streams;
 
 //  I need to find out second highest occuring charcter
 
@@ -24,7 +24,7 @@ public class Test05_Second_Highest_Occuring_Character {
                 .findFirst();
 
         map.entrySet().stream().sorted(Map.Entry.comparingByValue()).skip(1);
-        map.forEach((key,value)-> System.out.println(key+" "+value));
+    //    map.forEach((key,value)-> System.out.println(key+" "+value));
 
         System.out.println(secondHighests);
 

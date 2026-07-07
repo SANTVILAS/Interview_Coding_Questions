@@ -1,7 +1,6 @@
-package module10_java8;
+package module10_java8_Streams;
 
 import java.util.List;
-import java.util.Map;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 

@@ -1,4 +1,4 @@
-package module10_java8;
+package module10_java8_Streams;
 
 public class Test11_Flat_array {
     

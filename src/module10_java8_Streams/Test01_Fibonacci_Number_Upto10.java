@@ -1,4 +1,4 @@
-package module10_java8;
+package module10_java8_Streams;
 
 public class Test01_Fibonacci_Number_Upto10 {
 

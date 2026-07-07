@@ -1,6 +1,4 @@
-package module10_java8;
-
-import org.w3c.dom.ls.LSOutput;
+package module10_java8_Streams;
 
 import java.util.*;
 import java.util.stream.*;
