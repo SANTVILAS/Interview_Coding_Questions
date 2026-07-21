@@ -57,8 +57,5 @@ public class Test05_First_Non_Repeating_Character {
         } else {
             System.out.println("No Non-Repeating Character Found");
         }
-
-
-
     }
 }
