@@ -8,6 +8,18 @@ import java.util.stream.Collectors;
 
 public class Test07_Count_Character_Occurence {
 
+ /*   List<String>
+     ↓
+             "apple"  → a p p l e
+"banana" → b a n a n a
+"grapes" → g r a p e s
+     ↓
+    flatMap
+     ↓
+    ONE Stream<Character>
+     ↓
+    groupingBy + counting*/
+
     public static void main(String[] args) {
 
 

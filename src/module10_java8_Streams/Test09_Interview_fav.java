@@ -21,7 +21,9 @@ public class Test09_Interview_fav {
         //get all digit as numeric value
 
       List<Integer> list=  str.chars()
+              // Filter digits
                 .filter(Character::isDigit)
+              // Convert to character and then to numeric value
                 .map(c->(char)c)
                 .mapToObj(Character::getNumericValue)
                 .collect(Collectors.toList());

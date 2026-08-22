@@ -6,6 +6,10 @@ import java.util.stream.Collectors;
 public class Test08_Interview_fav {
 
     public static void main(String[] args) {
+
+        //sum of Digits
+
+
         String str = "$123 I Am A)(9 java $$34#5 Devloper#45";
 
         int ans=str.chars().filter(x->Character.isDigit(x)).map(x->Character.getNumericValue(x)).sum();
@@ -14,6 +18,8 @@ public class Test08_Interview_fav {
 
         System.out.println("=============================================");
 
+
+        //print all digits
         str.chars().filter(Character::isDigit)
                 .mapToObj(c->(char)c)
                 .forEach(System.out::println);

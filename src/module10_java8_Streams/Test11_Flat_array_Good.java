@@ -1,6 +1,6 @@
 package module10_java8_Streams;
 
-public class Test11_Flat_array {
+public class Test11_Flat_array_Good {
     
 /*    public static void main(String[] args) {
         int[][] arr = {{1,2,3}, {4,5,6}, {7,8,9}};

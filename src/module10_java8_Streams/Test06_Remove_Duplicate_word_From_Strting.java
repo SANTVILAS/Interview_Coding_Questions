@@ -24,8 +24,8 @@ public class Test06_Remove_Duplicate_word_From_Strting {
         List<String> list1=Arrays.stream(arr).distinct().collect(Collectors.toList());
 
         System.out.println(list);
-
-
         System.out.println(list1);
+
+
     }
 }
